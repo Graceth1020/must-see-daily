@@ -1,0 +1,107 @@
+{
+  "lastUpdated": "2026-12-06T05:00:12Z",
+  "finance": [
+    {
+      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+      "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+      "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+      "source": "CNBC",
+      "datetime": 1796500430,
+      "image": "https://image.cnbcfm.com/api/v1/image/108372953-1791245442647-2012-07-24T110000Z_96427114_TM3E87P1D1001_RTRMADP_3_FBI-REPORT-FORTHOOD.JPG?v=1792076287&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+      "source": "CNBC",
+      "datetime": 1796498189,
+      "image": "https://image.cnbcfm.com/api/v1/image/108558481-1795535711803-gettyimages-2306152896-US_STOCKS.jpeg?v=1795535744&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
+      "summary": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
+      "url": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
+      "source": "CNBC",
+      "datetime": 1796482801,
+      "image": "https://image.cnbcfm.com/api/v1/image/108564956-1796414958356-gettyimages-1756106641-2058024.jpeg?v=1796414979&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "AI notetakers are spreading at work. The legal risks are growing",
+      "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
+      "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+      "source": "CNBC",
+      "datetime": 1796479201,
+      "image": "https://image.cnbcfm.com/api/v1/image/108561889-1796162279489-gettyimages-2263885726-dag01588copy2.jpeg?v=1796162298&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
+      "summary": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
+      "url": "https://www.cnbc.com/i-bought-a-house-for-12000-in-rural-japan/",
+      "source": "CNBC",
+      "datetime": 1796475989,
+      "image": "https://image.cnbcfm.com/api/v1/image/108565189-1796452168032-Screenshot_2026-12-05_at_12903_AM.png?v=1796452229&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    }
+  ],
+  "ai": [
+    {
+      "title": "DoorDash Says Hackers Used ‘AI Tools’ to Steal Customer Data in Major Breach",
+      "description": "The food delivery app DoorDash said Thursday that hackers used artificial intelligence tools to access customers' personal data, including contact information…",
+      "url": "https://www.thegatewaypundit.com/2026/12/doordash-says-hackers-used-ai-tools-steal-customer/",
+      "source": "The Gateway Pundit",
+      "publishedAt": "2026-12-05T17:00:06Z",
+      "image": "https://www.thegatewaypundit.com/wp-content/uploads/cyber-attack-hacker-1200x630.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Tradition meets tech: Filtra Timber introduces Tim the Tarsier, its 24/7 AI wood expert",
+      "description": "FILTRA Timber is bringing innovation to the traditional timber industry by using artificial intelligence to connect with architects, contractors, designers, furniture manufacturers and other wood-consuming businesses.",
+      "url": "https://www.manilatimes.net/2026/12/06/tmt-newswire/%20/tradition-meets-tech-filtra-timber-introduces-tim-the-tarsier-its-247-ai-wood-expert/2484242",
+      "source": "The Manila Times",
+      "publishedAt": "2026-12-05T16:07:00Z",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/05/1337595.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Palanca Awards literary talents persist amid AI",
+      "description": "The 76th edition of the Carlos Palanca Memorial Awards for Literature took place in an increasingly digital world, where people rely more on artificial intelligence (AI) for various needs.",
+      "url": "https://www.manilatimes.net/2026/12/06/the-sunday-times/cover-story/palanca-awards-literary-talents-persist-amid-ai/2484228",
+      "source": "The Manila Times",
+      "publishedAt": "2026-12-05T16:05:00Z",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/05/1337693.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Employers are thinking about AI wrong",
+      "description": "WASHINGTON, D.C. — Young people attempting to enter the job market in the United States, Europe, and elsewhere are justifiably worried that artificial intelligence (AI) is damaging their employment prospects. Many executives, impressed by what AI can do, have concluded that they need fewer workers, including fewer young employees who have strong educational qualifications but not much practical experience. Unfortunately, for employers and society alike, this is exactly the wrong conclusion to draw.",
+      "url": "https://www.manilatimes.net/2026/12/06/opinion/world/employers-are-thinking-about-ai-wrong/2484263",
+      "source": "The Manila Times",
+      "publishedAt": "2026-12-05T16:02:00Z",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/05/1337785.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "‘China’ hackers used AI to breach US agencies",
+      "description": "HACKERS tied to China are suspected of using advanced artificial intelligence (AI) tools to breach computer systems at several United States government agencies, including sensitive networks used by the Central Intelligence Agency and Federal Bureau of Investigation (FBI), The New York Times reported on Friday, citing US officials.",
+      "url": "https://www.manilatimes.net/2026/12/06/world/asia-oceania/china-hackers-used-ai-to-breach-us-agencies/2484278",
+      "source": "The Manila Times",
+      "publishedAt": "2026-12-05T16:02:00Z",
+      "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+      "title_cn": "",
+      "description_cn": ""
+    }
+  ]
+}
