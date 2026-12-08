@@ -1,0 +1,107 @@
+{
+  "lastUpdated": "2026-12-08T09:09:48Z",
+  "finance": [
+    {
+      "title": "Bitcoin volatility surpasses FTX collapse turmoil",
+      "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
+      "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
+      "source": "CNBC",
+      "datetime": 1796673206,
+      "image": "https://image.cnbcfm.com/api/v1/image/108565508-1796646130228-gettyimages-2307677997-Bitcoin.jpeg?v=1796646190&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
+      "source": "CNBC",
+      "datetime": 1796672857,
+      "image": "https://image.cnbcfm.com/api/v1/image/108222575-1762455192681-gettyimages-2244850883-AFP_83BB78P.jpeg?v=1775067290&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
+      "summary": "Bitcoin is showing signs of bottoming based on previous drawdowns",
+      "url": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
+      "source": "CNBC",
+      "datetime": 1796672695,
+      "image": "https://image.cnbcfm.com/api/v1/image/108373743-1791342277720-gettyimages-2296543585-img_3420.jpeg?v=1793320464&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+      "summary": "Opposing analyst notes on Micron underscore Wall Street's deep divide over the staying power of the AI-fueled memory boom.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+      "source": "CNBC",
+      "datetime": 1796666984,
+      "image": "https://image.cnbcfm.com/api/v1/image/108368258-1790359532001-gettyimages-2295121402-AFP_C8KZ4J9.jpeg?v=1790359643&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "What's working and not working in this market, and what we're doing about it",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/07/whats-working-and-not-working-in-this-market-and-what-were-doing-about-it.html",
+      "source": "CNBC",
+      "datetime": 1796664037,
+      "image": "https://image.cnbcfm.com/api/v1/image/108201438-1758308098561-gettyimages-2209621810-TFSPI_13042025-6443.jpeg?v=1776856244&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    }
+  ],
+  "ai": [
+    {
+      "title": "CSA: Agentic AI threats and the future of cloud security",
+      "description": "As artificial intelligence reshapes the cybersecurity landscape, cloud security teams are facing a new generation of threats — from increasingly",
+      "url": "https://www.europesays.com/3427591/",
+      "source": "EUROPE SAYS",
+      "publishedAt": "2026-12-07T21:00:40Z",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796677242-768x512.jpeg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Chemists work to solve heat and noise concerns of AI data centers",
+      "description": "The computing power that supports artificial intelligence comes with an engineering challenge: How do you keep those machines cool without causing environmental damage and disrupting nearby residents' lives? A University of Mississippi chemist says a new compound may help solve those problems.",
+      "url": "https://phys.org/news/2026-12-chemists-noise-ai-centers.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-07T21:00:08Z",
+      "image": "https://scx2.b-cdn.net/gfx/news/2026/chemists-work-to-solve.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Man held over AI-generated obscene WhatsApp image",
+      "description": "ISLAMABAD - The National Cyber Crime Investigation Agency (NCCIA) has arrested a man accused of using artificial intelligence (AI) to create a sexually explicit image of",
+      "url": "https://www.nation.com.pk/08-Dec-2026/man-held-ai-generated-obscene-whatsapp-image",
+      "source": "The Nation",
+      "publishedAt": "2026-12-07T20:40:00Z",
+      "image": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "AI initiative targets 100,000 students annually",
+      "description": "ISLAMABAD - A new initiative involving artificial intelligence (AI) will assess the abilities and skills of 100,000 Pakistani students annually, helping them identify",
+      "url": "https://www.nation.com.pk/08-Dec-2026/ai-initiative-targets-100-000-students-annually",
+      "source": "The Nation",
+      "publishedAt": "2026-12-07T20:40:00Z",
+      "image": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Compact AI shows promise for real-time brain monitoring under general anesthesia",
+      "description": "Researchers at the University of Limerick have developed a compact artificial intelligence (AI) system that could help anesthesiologists monitor brain activity and assess a patient's level of unconsciousness during surgery.",
+      "url": "https://medicalxpress.com/news/2026-12-compact-ai-real-brain-general.html",
+      "source": "Medical Xpress",
+      "publishedAt": "2026-12-07T20:30:01Z",
+      "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/ai-technology-can-impr.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    }
+  ]
+}
