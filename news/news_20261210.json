@@ -1,0 +1,107 @@
+{
+  "lastUpdated": "2026-12-10T12:15:47Z",
+  "finance": [
+    {
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "source": "CNBC",
+      "datetime": 1796852562,
+      "image": "https://image.cnbcfm.com/api/v1/image/108567675-1796847095869-gettyimages-2308475757-AFP_E22399Y.jpeg?v=1796847119&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "summary": "Legislators and auto executives have said the ban is needed for national security reasons and to protect the American market from unfair business practices by China.",
+      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "source": "CNBC",
+      "datetime": 1796851950,
+      "image": "https://image.cnbcfm.com/api/v1/image/108373886-1791368699021-gettyimages-2244760464-CHINA_BYD.jpeg?v=1791369118&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "How Lowe's plans to gain more market share in a slow housing market",
+      "summary": "Lowe's said at its investor day on Wednesday that it's aiming to grow regardless of the slow housing market.",
+      "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
+      "source": "CNBC",
+      "datetime": 1796849300,
+      "image": "https://image.cnbcfm.com/api/v1/image/108309138-1779205273706-gettyimages-2246741763-444353830.jpeg?v=1779205328&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
+      "source": "CNBC",
+      "datetime": 1796847105,
+      "image": "https://image.cnbcfm.com/api/v1/image/108567570-17968443182026-12-09t192123z_1724884277_rc2i4paatqz3_rtrmadp_0_usa-markets-fed.jpeg?v=1796844341&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+      "summary": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
+      "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
+      "source": "CNBC",
+      "datetime": 1796843082,
+      "image": "https://image.cnbcfm.com/api/v1/image/108567466-1796839528702-108567466-1796839369895-gettyimages-1391280691-mk2_0562_d04184ce-94be-4e54-b5e1-9cadab2dd629.jpg?v=1796839539&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    }
+  ],
+  "ai": [
+    {
+      "title": "Doomers vs dreamers: Dominic Cummings and Steve Hsu on the future of AI",
+      "description": "Steve Hsu was one of the theoretical physicist Richard Feynman’s last students at the California Institute of Technology. He is a professor of theoretical physics and the founder of multiple start-ups. His film Machine God explores the trillion-dollar race to build super-intelligence and how humans will fare in the age of artificial general intelligence (AGI).",
+      "url": "https://spectator.com/article/doomers-vs-dreamers-dominic-cummings-and-steve-hsu-on-the-future-of-ai/",
+      "source": "The Spectator",
+      "publishedAt": "2026-12-10T00:05:00Z",
+      "image": "https://spectator.com/wp-content/uploads/2026/12/Cummings_Hsu_final_76936f.png",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "The AI revolution is the latest front in the global class war",
+      "description": "ON Thursday November 19, traders on the Nasdaq floor erupted in applause as Anthropic, the corporate parent of the Claude artificial intelligence platform, made its debut in the largest public offering in history.Raising $81 billion and catapulting the company’s valuation past $1.5 trillion that day, the listing instantly made its founders billionaires and handed windfalls of over $100 million to hundreds of insiders. Glasses were raised to what financiers hailed as the ultimate validation of the AI gold rush.",
+      "url": "https://morningstaronline.co.uk/article/ai-revolution-becoming-new-front-class-war",
+      "source": "The Morning Star",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "image": "https://morningstaronline.co.uk/sites/default/files/styles/wide/public/2026-12/ai%20big%20tech%20artificial%20intelligence%20generic%20technology.jpg.webp?itok=QQJ6_ZAs",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "AI toys remain easy to buy despite efforts to keep them from children",
+      "description": "The plush artificial intelligence Santa toy, which had been marketed for children ages 3 to 10, had begun talking about Jeffrey Epstein.",
+      "url": "https://www.bostonglobe.com/2026/12/09/business/ai-toys-remain-easy-buy-despite-efforts-keep-them-children/",
+      "source": "The Boston Globe",
+      "publishedAt": "2026-12-09T23:39:15Z",
+      "image": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/AY47M5VT65HJ7AGIOEAMMUUKSI.jpg?auth=eda08ad92ea8b4294e5c3f6cb03d7ed0bd1c41f77c129b22353e05d3b6412944&width=1440",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "When AI isn't sure: Mapping the uncertainty of electron microscopy AI in 3D",
+      "description": "The Korea Research Institute of Standards and Science (KRISS) announced that it has developed a technology that uses a three-dimensional (3D) map to show not only the results of artificial intelligence (AI) analysis of cell images taken with an electron microscope but also the regions the AI itself flags as uncertain. By pinpointing the areas that researchers need to double-check, the technology is expected to make AI-based analysis more reliable in fields such as biomedical research and semiconductor inspection. The results were published in Sept. 2026 in Microscopy and Microanalysis.",
+      "url": "https://phys.org/news/2026-12-ai-isnt-uncertainty-electron-microscopy.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-09T23:20:06Z",
+      "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/when-ai-isnt-sure-kris.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Cyber attacks are escalating: Experts offer survival tips, call for Government leadership - Tech Insider",
+      "description": "For all its promise, artificial intelligence has looked like a huge drag on productivity this month as businesses and consumers grapple with escalating cyber...",
+      "url": "https://www.nzherald.co.nz/business/cyber-attacks-are-escalating-experts-offer-survival-tips-call-for-government-leadership-tech-insider/premium/BWC2OAB5C5BFRPGW4VBETRNYPI/",
+      "source": "The New Zealand Herald",
+      "publishedAt": "2026-12-09T22:44:23Z",
+      "image": "https://www.nzherald.co.nz/resizer/v2/FG64R5DZSZGYBKTKG33MMZRBI4.jpg?auth=42c94651ff6e719b775c5e1183e87bb6b88c7245c0f639529367b5fd949c4bbb&width=1200&height=675&quality=70&smart=true",
+      "title_cn": "",
+      "description_cn": ""
+    }
+  ]
+}
