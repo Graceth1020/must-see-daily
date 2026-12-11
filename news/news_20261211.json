@@ -1,0 +1,107 @@
+{
+  "lastUpdated": "2026-12-11T12:58:07Z",
+  "finance": [
+    {
+      "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
+      "summary": "The number of last-mile delivery companies has grown as more players have entered the market in a race to get packages to doorsteps as fast as possible.",
+      "url": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
+      "source": "CNBC",
+      "datetime": 1796990401,
+      "image": "https://image.cnbcfm.com/api/v1/image/108566603-1796753851226-gettyimages-2203209393-amarex_44825copy.jpeg?v=1796753929&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "source": "CNBC",
+      "datetime": 1796988891,
+      "image": "https://image.cnbcfm.com/api/v1/image/108047432-1728933732806-gettyimages-2178405094-sg011988_0atp0a6d.jpeg?v=1796946408&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+      "summary": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
+      "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+      "source": "CNBC",
+      "datetime": 1796987780,
+      "image": "https://image.cnbcfm.com/api/v1/image/104855894-GettyImages-827144982.jpg?v=1532563724&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+      "summary": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
+      "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+      "source": "CNBC",
+      "datetime": 1796979601,
+      "image": "https://image.cnbcfm.com/api/v1/image/106887438-1621878020988-abniss.jpg?v=1796940711&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Michigan auto industry under pressure from China, Southern states",
+      "summary": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
+      "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+      "source": "CNBC",
+      "datetime": 1796936401,
+      "image": "https://image.cnbcfm.com/api/v1/image/108306590-1778705168667-gettyimages-2256139835-imgl6299_rolgkcn9.jpeg?v=1778705294&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    }
+  ],
+  "ai": [
+    {
+      "title": "Huang vows to tighten control of Nvidia chips to fight smuggling",
+      "description": "CEO Jensen Huang is assigning the company a more deliberate role as the world’s gatekeeper of artificial intelligence computing power.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/nvidia-chip-curbs-smuggling/",
+      "source": "The Japan Times ",
+      "publishedAt": "2026-12-11T00:58:04Z",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578742.JPG?v=3.1",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "AI scribes are coming to your hospital bedside, raising questions about privacy, accuracy and consent",
+      "description": "Imagine you're recovering from surgery in the hospital. Your nurse comes in to check your incision, takes out a hospital-provided smartphone and asks if it's OK to record your conversation using an AI scribe. The nurse explains that this software listens as the two of you talk and uses artificial intelligence to draft notes for your medical record, so nurses can spend less time typing.",
+      "url": "https://medicalxpress.com/news/2026-12-ai-scribes-hospital-bedside-privacy.html",
+      "source": "Medical Xpress",
+      "publishedAt": "2026-12-11T00:50:01Z",
+      "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/bedside-nurse-with-pho.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Wall street tumbles 3% amid AI fears and interest hike; Trump blames Fed's 'insane' policy rates",
+      "description": "US stocks suffered a sharp selloff on Thursday, with all three major Wall Street indexes losing nearly 3% as concerns over artificial intelligence (AI)",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/wall-street-tumbles-3-amid-ai-fears-and-interest-hike-trump-blames-feds-insane-policy-rates/articleshow/136639432.cms",
+      "source": "Times of India",
+      "publishedAt": "2026-12-11T00:43:00Z",
+      "image": "https://static.toiimg.com/thumb/msid-136639513,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Global Market Today: Asian stocks slide as AI jitters sink tech firms",
+      "description": "Asian stock markets plummeted as US equity-index futures took a hit due to escalating worries over funding for the artificial-intelligence expansion. The dollar soared to its highest since April 2025, driven by a surge in demand for safe-haven assets. Notably, technology shares, especially in South Korea and Japan, faced substantial declines following a drop in US semiconductor stocks.",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-slide-as-ai-jitters-sink-tech-firms/articleshow/136639469.cms",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-11T00:41:05Z",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-147950,resizemode-75,msid-136639469/markets/us-stocks/news/global-market-today-asian-stocks-slide-as-ai-jitters-sink-tech-firms.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Will Mass. courts use AI to administer justice? Sounds like ‘science fiction’ to Chief Justice",
+      "description": "Massachusetts Chief Justice Kimberly Budd made her comments about the use of artificial intelligence at her state of the judiciary address Wednesday.",
+      "url": "https://www.masslive.com/westernmass/2026/12/will-mass-courts-use-ai-to-administer-justice-sounds-like-science-fiction-to-chief-justice.html",
+      "source": "MassLive",
+      "publishedAt": "2026-12-11T00:04:11Z",
+      "image": "https://www.masslive.com/resizer/v2/YWKNWE2VV5GJVLQJ4S2LKJDBYQ.JPG?auth=eaeb523dfcfa635c06b46d8a6e44396ef868602d103d03e87d316b742ce96410&width=1280&smart=true",
+      "title_cn": "",
+      "description_cn": ""
+    }
+  ]
+}
