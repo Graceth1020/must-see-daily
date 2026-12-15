@@ -1,0 +1,107 @@
+{
+  "lastUpdated": "2026-12-15T17:46:19Z",
+  "finance": [
+    {
+      "title": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/15/heres-what-jim-cramer-says-nvidia-must-do-after-the-stock-hit-a-1-year-low.html",
+      "source": "CNBC",
+      "datetime": 1797353358,
+      "image": "https://image.cnbcfm.com/api/v1/image/108565063-1796422733490-gettyimages-2307622710-nvidia_banking_TW_028_120326.jpeg?v=1796768857&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+      "summary": "Airbus is expanding its factory footprint in North Carolina and will increase production of fuselages for its A350 wide-body airplanes.",
+      "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+      "source": "CNBC",
+      "datetime": 1797351229,
+      "image": "https://image.cnbcfm.com/api/v1/image/108161469-1750321521082-gettyimages-2220095475-AA_18062025_2293554.jpeg?v=1797289631&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "source": "CNBC",
+      "datetime": 1797345804,
+      "image": "https://image.cnbcfm.com/api/v1/image/108300112-1777566927137-gettyimages-2273248179-MUSK_ALTMAN_TRIAL.jpeg?v=1777566981&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "We're buying more of a newer position as the market enters oversold territory",
+      "summary": "Our discipline dictates that when the S&P Oscillator breaches the minus-4% threshold, we look for some buy opportunities.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/15/were-buying-more-of-a-newer-position-as-the-market-enters-oversold-territory.html",
+      "source": "CNBC",
+      "datetime": 1797344877,
+      "image": "https://image.cnbcfm.com/api/v1/image/108126999-17437959902025-04-04t194522z_1966743906_rc27rda17sjy_rtrmadp_0_usa-stocks.jpeg?v=1747687355&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+      "summary": "The market is coming to its senses on Oracle's strong quarter.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+      "source": "CNBC",
+      "datetime": 1797342668,
+      "image": "https://image.cnbcfm.com/api/v1/image/108325267-1782203056487-gettyimages-1689131337-20090101230925-99-327234.jpeg?v=1790265645&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    }
+  ],
+  "ai": [
+    {
+      "title": "Deftech startup ASTRM raises $8.3 million led by Elevation Capital",
+      "description": "Founded in 2025 by the two IIT (Indian Institute of Technology) Bombay alumni, ASTRM is building an artificial intelligence (AI)-based platform that enables military equipment, including drones, radars, and other unmanned systems from different manufacturers, to communicate and work together.",
+      "url": "https://economictimes.indiatimes.com/tech/funding/deftech-startup-astrm-raises-8-3-million-led-by-elevation-capital/articleshow/136747280.cms",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-15T05:36:26Z",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-193628,resizemode-75,msid-136747280/tech/funding/deftech-startup-astrm-raises-8-3-million-led-by-elevation-capital.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Gateshead teachers win award for AI education project",
+      "description": "Gateshead teachers Frankie Langman and Callum Bone win award for North East AI Ambassadors programme helping pupils learn about artificial intelligence safely.",
+      "url": "https://www.thenorthernecho.co.uk/news/26816703.gateshead-teachers-win-award-ai-education-project/",
+      "source": "Northern Echo",
+      "publishedAt": "2026-12-15T05:30:00Z",
+      "image": "https://www.thenorthernecho.co.uk/resources/images/21842972.jpg?type=og-image",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "GOP Senator Introduces Bill to Ban AI Chip Exports and Investments in China",
+      "description": "Sen. Josh Hawley (R-MO) introduced the No AI Chips to China Act on Monday, Dec. 14, a legislative proposal aimed at preventing China’s access to advanced U.S. artificial intelligence (AI) technology – including semiconductors. According to CBS News, the bill would prohibit the export or diversion of AI technology to China, block U.S. companies from conducting […]",
+      "url": "https://www.naturalnews.com/2026-12-15-hawley-introduces-ban-ai-chip-exports-china.html",
+      "source": "Natural News",
+      "publishedAt": "2026-12-15T05:25:22Z",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/ai-chip-exports-china-technology-restrictions-no-ai-chips-to-china-act-8005-08722395-original.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Cloudflare CEO warns AI threatens online security in coming years",
+      "description": "Cloudflare CEO Matthew Prince warns that artificial intelligence will expose security vulnerabilities, leading to significant cyber disruptions over the next two years.",
+      "url": "https://www.newsbytesapp.com/news/science/cloudflare-ceo-warns-ai-threatens-online-security-in-coming-years/tldr",
+      "source": "NewsBytes",
+      "publishedAt": "2026-12-15T05:24:37Z",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_12091797312214.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Lawsuit Filed Against Google and PolyBuzz Alleges AI Chatbot Produced Sexually Explicit Content with 9",
+      "description": "Google and the AI companion app PolyBuzz were named as defendants in a lawsuit filed Dec. 2 in Los Angeles County Superior Court on behalf of a 9-year-old California girl who, according to the complaint, was exposed to sexually explicit content through the app’s artificial intelligence (AI) chatbots. The suit accuses both companies of failing […]",
+      "url": "https://www.naturalnews.com/2026-12-15-google-polybuzz-sued-ai-child-safety-allegations.html",
+      "source": "Natural News",
+      "publishedAt": "2026-12-15T05:15:24Z",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/ai-chatbot-lawsuit-sexually-explicit-content-child-safety-7998-e5798410-original.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    }
+  ]
+}
