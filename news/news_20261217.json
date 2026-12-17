@@ -1,0 +1,97 @@
+{
+  "lastUpdated": "2026-12-17T04:00:04Z",
+  "finance": [
+    {
+      "title": "Senate passes bill banning Chinese automakers in U.S.",
+      "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "source": "CNBC",
+      "datetime": 1797465283,
+      "image": "https://image.cnbcfm.com/api/v1/image/108189500-1755857653308-gettyimages-2211696271-cfoto-bydvehic250427_npQQ6.jpeg?v=1776312379&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+      "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+      "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+      "source": "CNBC",
+      "datetime": 1797463094,
+      "image": "https://image.cnbcfm.com/api/v1/image/108411126-1792017864822-TSMC_logo.jpg?v=1792017884&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+      "summary": "\"Going forward, bad news is good news and good news is bad news,\" the \"Mad Money\" host said.",
+      "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
+      "source": "CNBC",
+      "datetime": 1797462842,
+      "image": "https://image.cnbcfm.com/api/v1/image/107113455-NUP_198430_00728r.jpg?v=1697496177&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
+      "summary": "The pullback comes as Starbucks CEO Brian Niccol is increasingly confident about the company's trajectory after more than two years at the helm",
+      "url": "https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html",
+      "source": "CNBC",
+      "datetime": 1797458915,
+      "image": "https://image.cnbcfm.com/api/v1/image/108354097-1787684599727-Starbucks-Fall-Menu-Preview-2026.png?v=1787684638&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+      "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+      "source": "CNBC",
+      "datetime": 1797456568,
+      "image": "https://image.cnbcfm.com/api/v1/image/108132930-1744828336921-gettyimages-2209980669-hhs_autism_114_041625.jpeg?v=1797456549&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    }
+  ],
+  "ai": [
+    {
+      "title": "The Trump Administration Says AI So Far Is Changing Jobs, Not Eliminating Them, in a New Tracker",
+      "description": "WASHINGTON (AP) — The Trump administration on Wednesday launched a new initiative to monitor how artificial intelligence is reshaping the U.S. economy — an effort to try to reassure a skeptical public about the technology’s potential benefits for workers.",
+      "url": "https://www.usnews.com/news/business/articles/2026-12-16/the-trump-administration-has-started-tracking-how-ai-is-changing-us-jobs-to-try-to-address-fears",
+      "source": "U.S. News & World Report",
+      "publishedAt": "2026-12-16T16:00:00Z",
+      "image": "https://www.usnews.com/dims4/USNEWS/7a135f7/2147483647/thumbnail/970x647/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2Fb4%2Ffea8895d2bded7de2eccbefa369768%2F9bfc56bbe1cd4599882b0d831713189eG2__Summit_78668.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "The Trump administration says AI so far is changing jobs, not eliminating them, in a new tracker",
+      "description": "The Trump administration has launched an initiative to monitor how artificial intelligence is reshaping the U.S. economy. It’s an effort to try to reassure a s… | ITV National News",
+      "url": "https://www.itv.com/news/2026-12-16/trump-administration-is-tracking-how-ai-is-changing-jobs-to-try-to-address-fears",
+      "source": "ITV News",
+      "publishedAt": "2026-12-16T16:00:00Z",
+      "image": "https://images.ctfassets.net/pjshm78m9jt4/cb072d5e3438456386c8e26751084f42/f34ecbf202619f360e5dbddd17817dee/cb072d5e3438456386c8e26751084f42?fm=jpg&fit=fill&f=faces&w=1600&h=1067&q=80",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+      "description": "LOS ANGELES, California — Google said Wednesday it will let schools turn off artificial intelligence features in its search engine following a $1 billion settlement with the Federal Trade Commission, which accused the tech giant of deceptively integrating AI into software used widely by children.",
+      "url": "https://www.manilatimes.net/2026/12/17/world/americas-emea/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement/2493088",
+      "source": "The Manila Times",
+      "publishedAt": "2026-12-16T16:00:00Z",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/16/1365382.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Bought an iPhone in the last 2 years? You may be eligible for $95 claim",
+      "description": "Some iPhone owners have less than two weeks to file a claim for part of Apple’s $250 billion settlement fund following a class-action lawsuit. The lawsuit alleged that Apple misled customers with a marketing campaign promoting artificial intelligence features for its Siri voice assistant that were not available when the company advertised them, resulting in claims of false advertising. The ...",
+      "url": "https://www.bostonherald.com/2026/12/16/iphone-class-action-settlement/",
+      "source": "The Boston Herald",
+      "publishedAt": "2026-12-16T15:00:27Z",
+      "image": "https://www.bostonherald.com/wp-content/uploads/2026/12/202612111309MCT_____PHOTO____BIZ-IPHONE-LAWSUIT-PAYOUT-EXPLAINER-FILEPIC-GET.jpg?w=2000&h=1333",
+      "title_cn": "",
+      "description_cn": ""
+    }
+  ]
+}
