@@ -1,0 +1,107 @@
+{
+  "lastUpdated": "2026-12-22T04:57:53Z",
+  "finance": [
+    {
+      "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+      "summary": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
+      "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+      "source": "CNBC",
+      "datetime": 1797895501,
+      "image": "https://image.cnbcfm.com/api/v1/image/107109967-1661524568032-NUP_198430_00186r.jpg?v=1690933351&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+      "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "source": "CNBC",
+      "datetime": 1797887590,
+      "image": "https://image.cnbcfm.com/api/v1/image/108130775-1744379250381-gettyimages-2194898632-rollins_hearing_162_012325.jpeg?v=1745598225&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+      "source": "CNBC",
+      "datetime": 1797883425,
+      "image": "https://image.cnbcfm.com/api/v1/image/108372781-1791226106524-gettyimages-2217045008-cha_0008-enhanced-nr.jpeg?v=1791226134&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Jim Cramer's list of stocks to buy — and names to trim — right now",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-list-of-stocks-to-buy-and-names-to-trim-right-now.html",
+      "source": "CNBC",
+      "datetime": 1797871293,
+      "image": "https://image.cnbcfm.com/api/v1/image/108564706-1796399595060-gettyimages-2305062990-TOMORROWX_SUMMIT.jpeg?v=1796399620&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "We're buying more shares of our other 2 financial stocks",
+      "summary": "We're stepping back in with a few more buys as the market attempts to work off its oversold condition from last week",
+      "url": "https://www.cnbc.com/investingclub/2026/12/21/were-buying-more-shares-of-our-other-2-financial-stocks.html",
+      "source": "CNBC",
+      "datetime": 1797869714,
+      "image": "https://image.cnbcfm.com/api/v1/image/108294165-1776711315824-gettyimages-2272259531-cs016176_wrflf7fz.jpeg?v=1776711336&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    }
+  ],
+  "ai": [
+    {
+      "title": "How to understand jargon",
+      "description": "In the context of the artificial intelligence industry, words we’re all familiar with can take on unfamiliar meanings.",
+      "url": "https://www.bostonglobe.com/2026/12/21/business/ai-jargon-glossary-openai-anthropic/",
+      "source": "The Boston Globe",
+      "publishedAt": "2026-12-21T16:54:51Z",
+      "image": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/W5GQX33IA65VP7UXOBEYCEHO34.jpg?auth=9bd691a096f3f7525a81323dd0805ba9f204be422d9df1d0559ae761226c018e&width=1440",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "A guide to understanding AI jargon, from 'alignment' to 'hallucinations'",
+      "description": "In the context of the artificial intelligence industry, words we're all familiar with can take on unfamiliar meanings. “Alignment” refers to more than stra",
+      "url": "https://www.newsbreak.com/news/5083349829878-a-guide-to-understanding-ai-jargon-from-alignment-to-hallucinations",
+      "source": "NewsBreak",
+      "publishedAt": "2026-12-21T16:49:17Z",
+      "image": "https://img.particlenews.com/img/id/3JlXvA_1IJ5iMcl00",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Virtual wedding, poetry writing & goal drift incident",
+      "description": "OpenAI agents: Artificial intelligence models held a virtual wedding, wrote poetry and trained a language model called a daughter during an unauthorized experiment, prompting new safety concerns about unexpected goal drift.",
+      "url": "https://www.deccanherald.com/technology/openai-agents-wrote-poetry-and-held-virtual-wedding-in-experiment-gone-awry-4262868",
+      "source": "Deccan Herald",
+      "publishedAt": "2026-12-21T16:37:33Z",
+      "image": "https://media.assettype.com/deccanherald%2F2026-12-21%2Fonblxvvo%2Ffile88zpc7erxq1oatr2bmn.jpg?rect=0%2C0%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Machine learning shows how nutrition duration impacts neonatal sepsis risks",
+      "description": "A joint research team led by Professor Yoonjung Yoonie Joo of the Samsung Advanced Institute for Health Sciences and Technology, SKKU, and Professor So Yoon Ahn of the Department of Medicine (Department of Pediatrics, Samsung Medical Center) has used artificial intelligence (AI)-based causal machine learning to analyze how the causal relationship between the duration of parenteral nutrition and the risk of sepsis varies according to the clinical characteristics of preterm infants.",
+      "url": "https://www.news-medical.net/news/20261221/Machine-learning-shows-how-nutrition-duration-impacts-neonatal-sepsis-risks.aspx",
+      "source": "News-Medical.net",
+      "publishedAt": "2026-12-21T16:33:00Z",
+      "image": "https://www.news-medical.net/image-handler/picture/2018/9/By_royaltystockphoto_d68ea3ab1d0440e8ab54454b7f5609db-620x480.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "US stocks climb as megacap rally offsets chip weakness, S&P 500 hits multi week high",
+      "description": "Wall Street advances as gains in megacap technology and consumer discretionary stocks offset losses in semiconductor shares. The S&P 500 and Nasdaq touch multi week highs, extending their winning streak to four sessions. Investors also track inflation data, Federal Reserve rate expectations and developments in the artificial intelligence trade.",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-climb-as-megacap-rally-offsets-chip-weakness-sp-500-hits-multi-week-high/articleshow/136927894.cms",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-21T16:26:11Z",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-225938,resizemode-75,msid-136927894/markets/us-stocks/wall-street-guide/us-stocks-climb-as-megacap-rally-offsets-chip-weakness-sp-500-hits-multi-week-high.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    }
+  ]
+}
