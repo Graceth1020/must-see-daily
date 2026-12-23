@@ -1,0 +1,107 @@
+{
+  "lastUpdated": "2026-12-23T04:11:01Z",
+  "finance": [
+    {
+      "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+      "summary": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged food.",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+      "source": "CNBC",
+      "datetime": 1797981164,
+      "image": "https://image.cnbcfm.com/api/v1/image/107113455-NUP_198430_00728r.jpg?v=1697496177&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
+      "source": "CNBC",
+      "datetime": 1797968725,
+      "image": "https://image.cnbcfm.com/api/v1/image/108575509-1797867666096-gettyimages-2311042749-anotherday52817475_hrnqpwo7.jpeg?v=1797867722&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+      "summary": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
+      "source": "CNBC",
+      "datetime": 1797961952,
+      "image": "https://image.cnbcfm.com/api/v1/image/108321059-1785871874808-108321059-1781273194282-IMG_9244.jpg?v=1785871902&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
+      "summary": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
+      "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+      "source": "CNBC",
+      "datetime": 1797960983,
+      "image": "https://image.cnbcfm.com/api/v1/image/108576277-1797955562089-gettyimages-2309405711-AA_15122026_3087677.jpeg?v=1797955593&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business",
+      "summary": "Eduardo Garcia helped grow Helados La Azteca, a Mexican ice pop company started by his father, into a five-location business that brings in millions of dollars per year.",
+      "url": "https://www.cnbc.com/make-it/2026/12/22/father-and-son-ice-pop-company-brings-in-over-2-million-annually.html",
+      "source": "CNBC",
+      "datetime": 1797958479,
+      "image": "https://image.cnbcfm.com/api/v1/image/108576241-1797953420316-still6.png?v=1797953472&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    }
+  ],
+  "ai": [
+    {
+      "title": "Consumers Turn a Tad Gloomy Ahead of Christmas",
+      "description": "The reversal in sentiment from November comes as the stock market rethinks artificial intelligence, and higher interest rates loom in 2027.",
+      "url": "https://www.usnews.com/news/economy/articles/2026-12-22/consumers-turn-a-tad-gloomy-ahead-of-christmas",
+      "source": "U.S. News & World Report",
+      "publishedAt": "2026-12-22T16:11:00Z",
+      "image": "https://www.usnews.com/dims4/USNEWS/b861765/2147483647/thumbnail/970x647/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2F7b%2Fb1%2F57ae8a3943059b8b0eb9c1284a4f%2Fgettyimages-2310424655.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "AI and jobs",
+      "description": "A FEAR that has grown in step with the rapid expansion of artificial intelligence (AI) over the past year has been the seemingly very real prospect that the technology could displace millions of workers. The concern is particularly acute here in the Philippines because one of our most productive economic sectors, the business process outsourcing and information technology (BPO-IT) sector, is perhaps the most likely area in which workers could lose their jobs to AI automation.",
+      "url": "https://www.manilatimes.net/2026/12/23/opinion/columns/ai-and-jobs/2496125",
+      "source": "The Manila Times",
+      "publishedAt": "2026-12-22T16:10:00Z",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404142.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Megadeals to drive global M&A surge",
+      "description": "NEW YORK/LONDON — The global mergers and acquisitions boom (M&A) is set to extend into 2027, reflecting robust corporate health and a shift to artificial intelligence (AI) that is leaving companies little choice but to adapt, bankers said.",
+      "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/megadeals-to-drive-global-ma-surge/2496227",
+      "source": "The Manila Times",
+      "publishedAt": "2026-12-22T16:10:00Z",
+      "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Nvidia’s $13B Hugging Face acquisition under fire",
+      "description": "DEMOCRATIC US Senator Elizabeth Warren on Monday (Tuesday in Manila) called on the Department of Justice to 'closely scrutinize' Nvidia's $12.93-billion acquisition of Hugging Face, warning the deal could further entrench the artificial intelligence (AI) chipmaker's dominance.",
+      "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/nvidias-13b-hugging-face-acquisition-under-fire/2496223",
+      "source": "The Manila Times",
+      "publishedAt": "2026-12-22T16:09:00Z",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1403895.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "US lawmakers pass chip export controls vs China",
+      "description": "WASHINGTON, D.C. — US lawmakers on Monday (Tuesday in Manila) unanimously passed a major bill aimed at tightening export controls on semiconductor chips crucial to artificial intelligence (AI) technology, with Beijing vowing to take “resolute measures” if the legislation becomes law.",
+      "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/us-lawmakers-pass-chip-export-controls-vs-china/2496219",
+      "source": "The Manila Times",
+      "publishedAt": "2026-12-22T16:06:00Z",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/22/1404252.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    }
+  ]
+}
