@@ -1,0 +1,107 @@
+{
+  "lastUpdated": "2026-12-30T04:19:38Z",
+  "finance": [
+    {
+      "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+      "source": "CNBC",
+      "datetime": 1798572456,
+      "image": "https://image.cnbcfm.com/api/v1/image/108554540-1795030907641-gettyimages-2305215715-TOMORROWX_SUMMIT.jpeg?v=1795030944&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+      "summary": "Experts flag four prediction market risks, from unclear settlement rules to thin trading and parlays. Here’s what to look for before you trade.",
+      "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+      "source": "CNBC",
+      "datetime": 1798563372,
+      "image": "https://image.cnbcfm.com/api/v1/image/108578778-1798563075407-Betting_edit_1.png?v=1798563208&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Amazon shares are doing something unusual",
+      "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+      "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+      "source": "CNBC",
+      "datetime": 1798563333,
+      "image": "https://image.cnbcfm.com/api/v1/image/108341734-1785334177351-gettyimages-2287498019-AMAZON_EARNS.jpeg?v=1785334197&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+      "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+      "source": "CNBC",
+      "datetime": 1798556371,
+      "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+      "summary": "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
+      "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
+      "source": "CNBC",
+      "datetime": 1798553526,
+      "image": "https://image.cnbcfm.com/api/v1/image/108576932-1798048983682-gettyimages-80272303-blr004524.jpeg?v=1798049043&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    }
+  ],
+  "ai": [
+    {
+      "title": "Asean Banks strengthen cooperation on AI Governance",
+      "description": "RAPID advances in artificial intelligence (AI) and emerging technologies are transforming the banking industry, introducing new opportunities and complex challenges that call for closer regional cooperation.",
+      "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/asean-banks-strengthen-cooperation-on-ai-governance/2498673",
+      "source": "The Manila Times",
+      "publishedAt": "2026-12-29T16:09:00Z",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/29/1409643.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Mistakes to avoid from an AI strategy",
+      "description": "A COMPANY can buy an artificial intelligence (AI) system in weeks. But the judgment of the company’s staff to, say, assess a loan, diagnose a faulty machine or manage a difficult client relationship can take years to develop.",
+      "url": "https://www.manilatimes.net/2026/12/30/business/top-business/mistakes-to-avoid-from-an-ai-strategy/2498748",
+      "source": "The Manila Times",
+      "publishedAt": "2026-12-29T16:08:00Z",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/29/1409627.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Jerry Ilao - Turning productivity into business value",
+      "description": "IF artificial intelligence can help an employee prepare a report in an hour instead of a day, what happens next? Does management decide sooner? Do customers receive better service? Or does the report sit unread until the Friday meeting?",
+      "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/jerry-ilao-turning-productivity-into-business-value/2498677",
+      "source": "The Manila Times",
+      "publishedAt": "2026-12-29T16:02:00Z",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/29/1409782.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "AI model spots maize leaf diseases and pests from field photos",
+      "description": "Maize leaves often show disease as small streaks and spots that look alike, and insect pests can be hard to see against the plant. Researchers at Qassim University and two partner universities in Pakistan have tested a single artificial intelligence design, called PlantDefender, on both problems.",
+      "url": "https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T16:00:01Z",
+      "image": "https://scx2.b-cdn.net/gfx/news/hires/2020/maize.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Microsoft CEO Questions Whether AI Boom Will Improve Lives",
+      "description": "Microsoft CEO Satya Nadella published an essay titled \"A Golden Age for the Living\" on X, expressing doubts about the benefits of the artificial intelligence",
+      "url": "https://forklog.com/en/microsoft-ceo-questions-whether-ai-boom-will-improve-lives/",
+      "source": "http://forklog.com/",
+      "publishedAt": "2026-12-29T16:00:00Z",
+      "image": "https://forklog.com/wp-content/uploads/II-ugrozhaet-chelovechestvu-AI.webp",
+      "title_cn": "",
+      "description_cn": ""
+    }
+  ]
+}
