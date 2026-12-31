@@ -1,0 +1,107 @@
+{
+  "lastUpdated": "2026-12-31T04:30:09Z",
+  "finance": [
+    {
+      "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+      "source": "CNBC",
+      "datetime": 1798659806,
+      "image": "https://image.cnbcfm.com/api/v1/image/108321021-1797447164621-108321021-1781271500454-gettyimages-2280560803-AFP_B6VR3R3.jpg?v=1797447173&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "source": "CNBC",
+      "datetime": 1798658000,
+      "image": "https://image.cnbcfm.com/api/v1/image/108567671-1796847003198-gettyimages-2308477161-AFP_E2239B4.jpeg?v=1796847026&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+      "summary": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
+      "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+      "source": "CNBC",
+      "datetime": 1798654478,
+      "image": "https://image.cnbcfm.com/api/v1/image/108575046-1797632121874-gettyimages-2224118836-026a7744.jpeg?v=1797632162&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "source": "CNBC",
+      "datetime": 1798651235,
+      "image": "https://image.cnbcfm.com/api/v1/image/108338700-1784743358981-gettyimages-2276601971-GOOGLE_IO.jpeg?v=1784743385&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    },
+    {
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "source": "CNBC",
+      "datetime": 1798641776,
+      "image": "https://image.cnbcfm.com/api/v1/image/108578868-1798577011766-gettyimages-1085852000-montana-greatfalls8415.jpeg?v=1798577041&w=1920&h=1080",
+      "title_cn": "",
+      "summary_cn": ""
+    }
+  ],
+  "ai": [
+    {
+      "title": "What defined India in 2026? Editors debate",
+      "description": "Editors assess how youth activism, economic resilience, farm distress, courts, dissent and technology shaped India in 2026. The discussion also examines unemployment, artificial intelligence, investment, cybersecurity and institutional accountability as major priorities and challenges for 2027.",
+      "url": "https://www.indiatoday.in/programme/democratic-newsroom/story/india-2026-youth-protests-economic-resilience-institutional-accountability-debate-3072127-2026-12-30",
+      "source": "India Today",
+      "publishedAt": "2026-12-30T16:29:09Z",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/democractive/story/202612/30_dec_26_it_07pm_democratic_news_room_full_news-democratic-pragya-261230-10551026-lscei_20261230151512_poster.0000009.jpg?VersionId=A_xYA.KzoduoZ_uuKbUhJUKo3xlogHi8",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Meta AI chief apologizes for using slur at a private event",
+      "description": "NASHVILLE, Tenn. — The chief artificial intelligence officer at tech giant Meta, the owner of popular apps such as Facebook, WhatsApp and Instagram, apologized for using a slur during a talk about AI at a private retreat over the summer. Meta Chief AI Officer Alexandr Wang made the remarks during",
+      "url": "https://triblive.com/news/world/meta-ai-chief-apologizes-for-using-slur-at-a-private-event/",
+      "source": "Pittsburgh Tribune-Review",
+      "publishedAt": "2026-12-30T16:12:32Z",
+      "image": "https://assets-varnish.triblive.com/2026/12/10260717_web1_10260717-c8f3febec2db4c909bdffa9c83c16347.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Meta's AI chief apologises for offensive remarks at private event",
+      "description": "Alexandr Wang has apologised for using a derogatory term during a discussion about artificial intelligence and its potential to outperform humans.",
+      "url": "https://www.euronews.com/2026/12/30/metas-ai-chief-apologises-for-offensive-remarks-at-private-event",
+      "source": "Euronews",
+      "publishedAt": "2026-12-30T16:10:55Z",
+      "image": "https://images.euronews.com/articles/stories/10/05/32/01/1200x675_cmsv2_51eae1c8-fa2f-51d2-904a-fcb7c67d0299-10053201.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "Big tech chiefs to face US Congress AI hearing",
+      "description": "WASHINGTON, D.C. — Five of the world's most prominent technology executives, including Elon Musk, Mark Zuckerberg and Sam Altman, will testify before US lawmakers in February as Democrats prepare an ambitious push to regulate artificial intelligence (AI).",
+      "url": "https://www.manilatimes.net/2026/12/31/business/foreign-business/big-tech-chiefs-to-face-us-congress-ai-hearing/2498830",
+      "source": "The Manila Times",
+      "publishedAt": "2026-12-30T16:06:00Z",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/29/1410029.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    },
+    {
+      "title": "The AI winter is already here",
+      "description": "OXFORD — Governments are falling further behind in their ability to contain the risks of increasingly capable artificial intelligence (AI). In the past few weeks alone, a series of AI-enabled cyberattacks has targeted businesses, critical infrastructure and government institutions, disrupting everything from the UK pensions system to Maryland’s unemployment insurance scheme. For years, experts have spoken of a possible “cyber winter,” using the metaphor to describe a dramatic escalation in cyberthreats. With governments around the world now urging citizens to stockpile essential supplies, it’s clear that the cyber winter is well and truly here.",
+      "url": "https://www.manilatimes.net/2026/12/31/opinion/columns/the-ai-winter-is-already-here/2499207",
+      "source": "The Manila Times",
+      "publishedAt": "2026-12-30T16:01:00Z",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/30/1410887.jpg",
+      "title_cn": "",
+      "description_cn": ""
+    }
+  ]
+}
